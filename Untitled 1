@@ -1,0 +1,23 @@
+"message": "Validation failed for argument [0] in public org.springframework.http.ResponseEntity
+<java.lang.Object> com.in28minutes.rest.webservices.restful_web_services.user.UserResource.saveUser
+(com.in28minutes.rest.webservices.restful_web_services.user.User) with 2 errors: [Field error in
+ object 'user' on field 'name': rejected value [vi]; codes [Size.user.name,Size.name,Size.java.lang
+ .String,Size]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes 
+ [user.name,name]; arguments []; default message [name],2147483647,4]; default message [size must be
+  between 4 and 2147483647]] [Field error in object 'user' on field 'birthDate': rejected value 
+  [2026-07-21]; codes [Past.user.birthDate,Past.birthDate,Past.java.time.LocalDate,Past]; arguments 
+  [org.springframework.context.support.DefaultMessageSourceResolvable: codes [user.birthDate,birthDate];
+   arguments []; default message [birthDate]]; default message [must be a past date]] ",
+
+
+
+"message": "Validation failed for argument [0] in public org.springframework.http.ResponseEntity
+<java.lang.Object> com.in28minutes.rest.webservices.restful_web_services.user.UserResource.saveUser
+(com.in28minutes.rest.webservices.restful_web_services.user.User) with 2 errors: [Field error in object
+ 'user' on field 'name': rejected value [i]; codes [Size.user.name,Size.name,Size.java.lang.String,Size]
+ ; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [user.name,name]
+ ; arguments []; default message [name],2147483647,2]; default message [name must be atleast 2 letters]]
+  [Field error in object 'user' on field 'birthDate': rejected value [2026-07-21]; codes [Past.user.birt
+  hDate,Past.birthDate,Past.java.time.LocalDate,Past]; arguments [org.springframework.context.support.Def
+  aultMessageSourceResolvable: codes [user.birthDate,birthDate]; arguments []; default message [birthDat
+  e]]; default message [birth date should be past]] ",
